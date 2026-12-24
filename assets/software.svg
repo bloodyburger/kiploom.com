@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 92" fill="none"><defs><linearGradient id="t" gradientUnits="userSpaceOnUse" x1="5" y1="75" x2="99" y2="18"><stop stop-color="#3634fe"/><stop offset=".48" stop-color="#5069ff"/><stop offset="1" stop-color="#8a62ff"/></linearGradient></defs><g stroke="url(#t)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.24">
+<path opacity="1" d="M51 7q4-2 8 0L99 27q4 2 0 4L59 51q-4 2-8 0L11 31q-4-2 0-4Z"/>
+<path opacity="1" d="M51 10.27q4-2 8 0L99 30.27q4 2 0 4L59 54.269999999999996q-4 2-8 0L11 34.269999999999996q-4-2 0-4Z"/>
+<path opacity="1" d="M51 13.55q4-2 8 0L99 33.55q4 2 0 4L59 57.55q-4 2-8 0L11 37.55q-4-2 0-4Z"/>
+<path opacity="1" d="M51 16.82q4-2 8 0L99 36.82q4 2 0 4L59 60.82q-4 2-8 0L11 40.82q-4-2 0-4Z"/>
+<path opacity="1" d="M51 20.09q4-2 8 0L99 40.09q4 2 0 4L59 64.09q-4 2-8 0L11 44.09q-4-2 0-4Z"/>
+<path opacity="1" d="M51 23.36q4-2 8 0L99 43.36q4 2 0 4L59 67.36q-4 2-8 0L11 47.36q-4-2 0-4Z"/>
+<path opacity="1" d="M51 26.64q4-2 8 0L99 46.64q4 2 0 4L59 70.64q-4 2-8 0L11 50.64q-4-2 0-4Z"/>
+<path opacity="1" d="M51 29.91q4-2 8 0L99 49.91q4 2 0 4L59 73.91q-4 2-8 0L11 53.91q-4-2 0-4Z"/>
+<path opacity="1" d="M51 33.18q4-2 8 0L99 53.18q4 2 0 4L59 77.18q-4 2-8 0L11 57.18q-4-2 0-4Z"/>
+<path opacity="1" d="M51 36.45q4-2 8 0L99 56.45q4 2 0 4L59 80.45q-4 2-8 0L11 60.45q-4-2 0-4Z"/>
+<path opacity="1" d="M51 39.73q4-2 8 0L99 59.73q4 2 0 4L59 83.72999999999999q-4 2-8 0L11 63.73q-4-2 0-4Z"/>
+<path opacity="1" d="M51 43q4-2 8 0L99 63q4 2 0 4L59 87q-4 2-8 0L11 67q-4-2 0-4Z"/></g></svg>
